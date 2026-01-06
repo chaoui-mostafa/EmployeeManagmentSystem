@@ -1,4 +1,4 @@
-Here's the complete README.md file with all the content combined for GitHub:
+
 
 ```markdown
 # 🧑‍💼 Employee Management System (Java Swing & MySQL)
